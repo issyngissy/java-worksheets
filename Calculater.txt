@@ -1,0 +1,13 @@
+BEGIN Calculater
+
+    Main
+
+        numOne <- INPUT ASK USER "Enter number one: "
+        numTwo <_ INPUT ASK USER "Enter number two: "
+
+        answer = numOne + numTwo
+
+        PRINT answer
+
+    END Main
+END Calculater
