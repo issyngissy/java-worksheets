@@ -1,0 +1,44 @@
+
+BEGIN Menu
+
+int numOne, numTwo
+
+Menu()
+    PRINT What would you like to do?
+            > 1. Sum of 2 Integers
+            > 2. Product of 2 Integers
+            > 3. Determine if 2 Integers are Divisible
+            > 0. Exit
+    CAPTURE USER INPUT AS "CHOICE"
+
+    SWITCH (choice)
+        CASE 1
+            Sum_of_two_ints()
+            break
+        CASE 2 
+            Prod_of_two_ints()
+            break
+        CASE 3 
+            two_ints_are_dvisible()
+            break
+        CASE 0
+            exit()
+            break
+    END SWITCH
+END Menu
+
+Sum_of_two_ints()
+
+    numOne <- INPUT ASK USER "Enter number one: "
+    numTwo <_ INPUT ASK USER "Enter number two: "
+
+    answer = numOne + numTwo
+
+    PRINT answer
+    
+
+
+
+
+
+
