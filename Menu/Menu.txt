@@ -35,9 +35,31 @@ Sum_of_two_ints()
     answer = numOne + numTwo
 
     PRINT answer
+END METHOD
+
+Prod_of_two_ints()
     
+    numOne <- INPUT ASK USER "Enter number one: "
+    numTwo <_ INPUT ASK USER "Enter number two: "
 
+    answer = numOne % numTwo
 
+    PRINT answer
+END METHOD
+
+two_ints_are_dvisible()
+    
+    numOne <- INPUT ASK USER "Enter number one: "
+    numTwo <_ INPUT ASK USER "Enter number two: "
+
+    answer = numOne % numTwo
+
+    PRINT answer
+END METHOD
+
+exit()
+    print "program exited"
+END METHOD
 
 
 

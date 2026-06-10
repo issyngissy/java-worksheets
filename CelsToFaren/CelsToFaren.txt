@@ -1,0 +1,13 @@
+BEGIN CelsToFaren
+
+    Main
+
+        cels <- PROMPT THE USER "Enter your Degrees Celsius to be converted to Faren: "
+
+        faren = (9/5) * cels + 32
+
+        PRINT cels + "Degrees Celsius is " + faren + "Farenheight"
+        
+    END Main
+
+END CelsToFaren

@@ -1,0 +1,23 @@
+BEGIN CelsToFaren
+
+    Main
+
+        choice <- PROMPT THE USER "Would you like to convert from:" + NEW LINE + "(1). Celsius to Faren," + NEW LINE "(2). or Faren to Celsius"
+
+        IF choice EQUALS 1
+            cels <- PROMPT THE USER "Enter your Degrees Celsius to be converted to Faren: "
+
+            faren = (9/5) * cels + 32
+
+            PRINT cels + "Degrees Celsius is " + faren + "Farenheight"
+
+        ELIF choice EQUALS 2
+            faren <- PROMPT THE USER "Enter your Faren to be converted to Degrees Celsius: "
+
+            cels = 1.8 * (faren - 32)
+
+            PRINT faren + "Farenheight is " + cels + "Degrees Celsius"
+        
+    END Main
+
+END CelsToFaren
